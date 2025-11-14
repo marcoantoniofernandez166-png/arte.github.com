@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: url("wallhaven-3zlgz6_1920x1080.png") no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    color: #fff;
+}
+
+/* Contenedor principal */
+.overlay {
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.texto-fondo {
+  background: rgba(252, 140, 76, 0.25);
+  padding: 20px;
+  border-radius: 15px;
+  color: #e5ff00; /* asegura contraste */
+  flex: 2;
+  font-size: 1rem;
+  line-height: 1.5;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px; /* Espacio entre texto e imagen */
+  margin: 40px;
+}
+
+.texto {
+    background: rgba(252, 140, 76, 0.25);
+  padding: 20px;
+  border-radius: 15px;
+  color: #e5ff00; /* asegura contraste */
+  flex: 2;
+  font-size: 1rem;
+  line-height: 1.5;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px; /* Espacio entre texto e imagen */
+  margin: 40px;
+}
+
+/* Título */
+h1 {
+background: #c96f00; /* naranja oscuro */
+display: inline-block;
+padding: 40px 100px;
+border-radius: 50px; /* forma ovalada */
+font-size: 2rem;
+font-weight: bold;
+color: #f9f98f; /* amarillo pastel */
+margin-bottom: 40px;
+text-transform: uppercase;
+}
+
+.foto img:hover {
+transform: scale(1.05); /* efecto zoom suave */
+box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+}
+
+.img-del-autor {
+width: 200px; /* tamaño horizontal */
+height: auto; /* mantiene proporción */
+display: block;
+float: right;
+margin-left: 0 auto; /* la centra */
+border-radius: 15px; /* opcional: bordes redondeados */
+flex: 1;
+display: flex;
+justify-content: flex-end;
+}
